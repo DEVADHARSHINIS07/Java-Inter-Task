@@ -17,9 +17,3 @@ javac NumberGuessingGame.java
 java NumberGuessingGame
 ```
 
-## Scoring
-```
-Score = (8 - attempts) * 10
-```
-
-The score is maintained during the program session and resets when the application exits.
