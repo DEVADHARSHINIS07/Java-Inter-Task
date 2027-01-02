@@ -37,9 +37,15 @@ public class StudentManagementSystem {
             System.out.println("4. Exit");
 
             switch (readLine("Enter your choice: ")) {
-                case "1": addStudent(); break;
-                case "2": viewStudents(); break;
-                case "3": searchStudent(); break;
+                case "1":
+                    addStudent();
+                    break;
+                case "2":
+                    viewStudents();
+                    break;
+                case "3":
+                    searchStudent();
+                    break;
                 case "4":
                     System.out.println("Goodbye!");
                     return;
@@ -58,8 +64,8 @@ public class StudentManagementSystem {
         }
 
         String name = readLine("Enter name: ");
-        while (name.isEmpty()) {
-            name = readLine("Name cannot be empty. Enter name: ");
+        while (!name.matches("[A-Za-z][A-Za-z .]*")) {
+            name = readLine("Use letters only. Enter name: ");
         }
 
         students.add(new Student(id, name, readMarks()));

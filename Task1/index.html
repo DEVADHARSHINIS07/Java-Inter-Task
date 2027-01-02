@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Management System</h1>
+
+    <h2>Add student</h2>
+    <form id="addForm">
+      <label>ID <input type="number" id="id" min="1" required></label>
+      <label>Name <input type="text" id="name" required></label>
+      <div id="subjects"></div>
+      <button type="submit">Add student</button>
+    </form>
+    <p id="message" role="status"></p>
+
+    <h2>Search student</h2>
+    <form id="searchForm">
+      <label>ID <input type="number" id="searchId" required></label>
+      <button type="submit">Search</button>
+      <button type="button" id="viewAll">View all</button>
+    </form>
+
+    <h2>Students</h2>
+    <div class="scroll">
+      <table>
+        <thead id="head"></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
