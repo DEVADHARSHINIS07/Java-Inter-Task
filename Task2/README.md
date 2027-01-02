@@ -1,31 +1,25 @@
-# Task 2 – Number Guessing Game
+# Number Guessing Game
 
-A simple Java game where the player guesses a random number between 1 and 100.
+A Java console game in which the player guesses a randomly generated number between 1 and 100.
 
-## Main Features
-- Random number generation.
-- Maximum 7 attempts.
-- Hints: Too High or Too Low.
-- Score calculation.
-- Option to play again.
+## Features
+- Seven attempts per round.
+- Higher or lower hints after each guess.
+- Score calculation and replay option.
 
-## Concepts Used
-- Java basics
-- Random class
-- Scanner
-- Loops and conditional statements
-- User input validation
+## Key Concepts
+Java, Random, Scanner, loops, conditional statements, and input validation.
 
-## Run
+## Run the Application
 ```bash
 cd Task2
 javac NumberGuessingGame.java
 java NumberGuessingGame
 ```
 
-## Score
+## Scoring
 ```
 Score = (8 - attempts) * 10
 ```
 
-**Note:** Score is stored in memory and resets when the program closes.
+The score is maintained during the program session and resets when the application exits.
