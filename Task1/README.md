@@ -17,5 +17,3 @@ javac StudentMarks.java
 java StudentMarks
 ```
 
-## Data Storage
-Records are stored in memory and are cleared when the application exits.
