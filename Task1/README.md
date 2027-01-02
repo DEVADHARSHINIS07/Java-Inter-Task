@@ -1,27 +1,21 @@
-# Task 1 – Student Marks Management System
+# Student Marks Management System
 
-A simple Java console application to manage student marks.
+A Java console application for managing student records and academic marks.
 
-## Main Features
-- Add student details and marks.
-- View all students.
-- Search students using ID.
+## Features
+- Add, view, and search student records.
 - Calculate total and average marks.
-- Validate student ID and marks.
+- Validate student IDs and marks.
 
-## Concepts Used
-- Java basics
-- Classes and objects
-- ArrayList
-- Loops and conditional statements
-- User input using Scanner
-- Methods
+## Key Concepts
+Java, OOP, ArrayList, methods, loops, conditional statements, and Scanner.
 
-## Run
+## Run the Application
 ```bash
 cd "Task1/Student Marks"
 javac StudentMarks.java
 java StudentMarks
 ```
 
-**Note:** Student records are stored in memory. Data will be lost when the program closes.
+## Data Storage
+Records are stored in memory and are cleared when the application exits.
